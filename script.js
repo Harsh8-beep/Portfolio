@@ -39,6 +39,7 @@ function applyAccentColor() {
   const brightness = 0.2126 * luminance[0] + 0.7152 * luminance[1] + 0.0722 * luminance[2];
   document.body.style.setProperty('--user-accent', hex);
   document.body.style.setProperty('--user-accent-contrast', brightness > 0.42 ? '#171717' : '#ffffff');
+  document.body.style.setProperty('--user-bg-tint', `color-mix(in srgb, ${hex} 30%, transparent)`);
 }
 
 accentColorPicker.addEventListener('input', () => {

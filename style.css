@@ -851,11 +851,12 @@ ul { list-style: none; }
   --control-shadow: none; --control-radius: 6px;
   --button-background: #a14d35; --button-color: #fff;
   --user-accent: #a14d35; --user-accent-contrast: #fff;
+  --user-bg-tint: transparent;
   --hero-background: transparent; --hero-border: 0; --hero-radius: 0; --hero-shadow: none;
 }
-body { background: var(--page-background); color: var(--text); }
-.hero { background: var(--hero-background); border: var(--hero-border); border-radius: var(--hero-radius); box-shadow: var(--hero-shadow); backdrop-filter: var(--card-blur); -webkit-backdrop-filter: var(--card-blur); }
-#navbar, #navbar.scrolled, .mobile-menu { background: color-mix(in srgb, var(--bg) 94%, transparent); }
+body { background: linear-gradient(var(--user-bg-tint), var(--user-bg-tint)), var(--page-background); color: var(--text); }
+.hero { background: linear-gradient(var(--user-bg-tint), var(--user-bg-tint)), var(--hero-background); border: var(--hero-border); border-radius: var(--hero-radius); box-shadow: var(--hero-shadow); backdrop-filter: var(--card-blur); -webkit-backdrop-filter: var(--card-blur); }
+#navbar, #navbar.scrolled, .mobile-menu { background: linear-gradient(var(--user-bg-tint), var(--user-bg-tint)), color-mix(in srgb, var(--bg) 94%, transparent); }
 .glass {
   background: var(--card-background); border: var(--card-border); border-radius: var(--card-radius);
   box-shadow: var(--card-shadow); backdrop-filter: var(--card-blur); -webkit-backdrop-filter: var(--card-blur);
@@ -879,7 +880,7 @@ body { background: var(--page-background); color: var(--text); }
 .gradient-text { background: var(--grad2); -webkit-background-clip: text; background-clip: text; }
 .section-tag, .about-tags span, .tech-chip, .project-tags span { color: var(--purple); }
 .hamburger span { background: var(--text); }
-.footer { background: var(--bg2); border-top: 1px solid var(--border); box-shadow: none; }
+.footer { background: linear-gradient(var(--user-bg-tint), var(--user-bg-tint)), var(--bg2); border-top: 1px solid var(--border); box-shadow: none; }
 .style-selector {
   max-width: 220px; padding: 10px 36px 10px 14px; border: var(--control-border);
   border-radius: 999px; color: var(--text); background: var(--control-background);
