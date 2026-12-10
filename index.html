@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Patel | Software Developer & AI Enthusiast</title>
+  <meta name="description"
+    content="Portfolio of Harsh Patel – Software Developer, AI/ML Enthusiast & Full Stack Developer building innovative digital solutions." />
+  <meta name="keywords" content="Harsh Patel, Portfolio, Full Stack Developer, AI, Machine Learning, Python, React, Bhopal" />
+  <meta name="author" content="Harsh Patel" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-canvas">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">HP<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-hire">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Harsh Patel</span>
+        <br>
+        <span class="typewriter" id="typewriter"></span>
+      </h1>
+      <p class="hero-desc">
+        I craft intelligent digital solutions — from AI-powered applications to full-stack web platforms.
+        Passionate about turning complex problems into elegant, scalable products.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Let's Talk</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Certifications</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-glow"></div>
+        <div class="avatar-img">
+          <img src="Image/Image.png" alt="Harsh Patel"
+            style="width: 100%; height: 100%; object-fit: cover; z-index: 2;" />
+        </div>
+        <div class="orbit orbit-1">
+          <div class="orbit-dot"></div>
+        
+        </div>
+        <div class="orbit orbit-2">
+          <div class="orbit-dot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass">
+          <div class="about-icon">🎓</div>
+          <h3>Education</h3>
+          <p>Pursuing B.Tech in CSE with specialization in AI & Data Science from Sagar Institute of Science and Technology, Bhopal (2024–2028).</p>
+        </div>
+        <div class="about-card glass featured">
+          <div class="about-icon">👨‍💻</div>
+          <h3>Who I Am</h3>
+          <p>I'm <strong>Harsh Patel</strong>, a motivated technology enthusiast with a strong interest in Software Development, Artificial Intelligence, and emerging technologies. I enjoy learning new technologies, solving real-world problems, and developing innovative and practical solutions. I'm a quick learner, adaptable to new environments, and enjoy working both independently and collaboratively.</p>
+          <div class="about-tags">
+            <span>Problem Solver</span><span>Team Leader</span><span>Quick Learner</span><span>Adaptable</span>
+          </div>
+        </div>
+        <div class="about-card glass">
+          <div class="about-icon">🚀</div>
+          <h3>Goals</h3>
+          <p>Seeking opportunities to apply my skills, gain industry experience, contribute to impactful projects, and continuously grow as a technology professional.</p>
+        </div>
+      </div>
+      <div class="about-details">
+        <div class="detail-item"><span class="detail-label">📍 Location</span><span>Bhopal, Madhya Pradesh, India</span></div>
+        <div class="detail-item"><span class="detail-label">💼 Focus</span><span>Full Stack & AI/ML</span></div>
+        <div class="detail-item"><span class="detail-label">🌐 Languages</span><span>English, Hindi</span></div>
+        <div class="detail-item"><span class="detail-label">📧 Email</span><span>harsh8012004@gmail.com</span></div>
+        <div class="detail-item"><span class="detail-label">⚡ Status</span><span class="status-green">Open to Work</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Timeline -->
+  <section id="education" class="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education <span class="gradient-text">Timeline</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item glass">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 – 2028</div>
+          <h3>B.Tech – CSE (AI & Data Science)</h3>
+          <p class="timeline-institution">Sagar Institute of Science and Technology, Gandhinagar, Bhopal, MP</p>
+          <p class="timeline-desc">Specialization in Artificial Intelligence & Data Science. Active participant in hackathons and tech events.</p>
+        </div>
+        <div class="timeline-item glass">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024</div>
+          <h3>12th – MP Board (PCM + Biology)</h3>
+          <p class="timeline-institution">Vidya Sagar Hr. Sec. School, Bhanpur, Bhopal, MP</p>
+          <p class="timeline-desc">Served as <strong>Head Boy</strong>. Focus on Physics, Chemistry, Mathematics & Biology.</p>
+          <div class="timeline-badge">🏅 Head Boy</div>
+        </div>
+        <div class="timeline-item glass">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2022</div>
+          <h3>10th – MP Board</h3>
+          <p class="timeline-institution">Vidya Sagar Hr. Sec. School, Bhanpur, Bhopal, MP</p>
+          <p class="timeline-desc">Completed secondary education with a strong foundation in science and mathematics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category glass">
+          <h3>🌐 Frontend Development</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span>HTML5 / CSS3</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item"><span>JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item"><span>React.js</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3>🗄️ Backend & Database</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span>Django / Flask</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item"><span>MySQL / PostgreSQL</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item"><span>MongoDB</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3>💻 Programming Languages</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span>Python</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item"><span>C / C++</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3>🤖 AI / ML & Data Science</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span>Machine Learning / Deep Learning</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item"><span>LLM / NLP / RAG</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item"><span>NumPy / Pandas / Matplotlib</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3>🚀 Deployment & Tools</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span>Git / GitHub</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item"><span>Render / Vercel</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item"><span>MS Office / PowerBI</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3>📐 Core CS Concepts</h3>
+          <div class="skill-items">
+            <div class="skill-item"><span>OOPs</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item"><span>REST APIs</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item"><span>Auth Systems</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tech-stack">
+        <span class="tech-chip">Python</span>
+        <span class="tech-chip">C++</span>
+        <span class="tech-chip">HTML5</span>
+        <span class="tech-chip">CSS3</span>
+        <span class="tech-chip">JavaScript</span>
+        <span class="tech-chip">React.js</span>
+        <span class="tech-chip">Django</span>
+        <span class="tech-chip">Flask</span>
+        <span class="tech-chip">MySQL</span>
+        <span class="tech-chip">PostgreSQL</span>
+        <span class="tech-chip">MongoDB</span>
+        <span class="tech-chip">NumPy</span>
+        <span class="tech-chip">Pandas</span>
+        <span class="tech-chip">Matplotlib</span>
+        <span class="tech-chip">Seaborn</span>
+        <span class="tech-chip">Machine Learning</span>
+        <span class="tech-chip">NLP</span>
+        <span class="tech-chip">RAG</span>
+        <span class="tech-chip">LLM</span>
+        <span class="tech-chip">Git</span>
+        <span class="tech-chip">REST APIs</span>
+        <span class="tech-chip">PowerBI</span>
+        <span class="tech-chip">Prompt Engineering</span>
+      </div>
+
+      <!-- Professional Skills -->
+      <div class="section-header" style="margin-top: 80px;">
+        <span class="section-tag">Soft Power</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="professional-skills-grid">
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">🗣️</div>
+          <h4>Communication</h4>
+          <p>Clear, concise, and to-the-point — in speaking, writing, and active listening.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">🤝</div>
+          <h4>Teamwork</h4>
+          <p>Collaborative mindset with experience working in cross-functional teams toward shared goals.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">🧩</div>
+          <h4>Problem Solving</h4>
+          <p>Finding root causes of issues and testing smart, efficient solutions methodically.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">👑</div>
+          <h4>Leadership</h4>
+          <p>Project lead experience — guiding, motivating, and supporting teams to deliver results.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">💡</div>
+          <h4>Emotional Intelligence</h4>
+          <p>Understanding own feelings and showing empathy toward others in professional settings.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">⏰</div>
+          <h4>Time Management</h4>
+          <p>Organizing daily tasks efficiently and prioritizing urgent work under tight deadlines.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">🔄</div>
+          <h4>Adaptability</h4>
+          <p>Staying calm and flexible when plans or technology change — quick learner of new tools.</p>
+        </div>
+        <div class="prof-skill-card glass">
+          <div class="prof-icon">🤖</div>
+          <h4>Prompt Engineering</h4>
+          <p>AI optimization & interactions — crafting effective prompts for maximum AI output quality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Featured: VidyaSarthi -->
+        <div class="project-card glass featured-project">
+          <div class="project-badge">⭐ Featured — Led by Harsh Patel</div>
+          <div class="project-header">
+            <div class="project-icon">🏫</div>
+            <div class="project-links">
+              <a href="https://github.com/Harsh8-beep" class="proj-link" title="GitHub" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+              <a href="https://web-chi-snowy-74.vercel.app/" class="proj-link" title="Live Demo" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3>VidyaSarthi – AI-Based Student-Parent Monitoring App</h3>
+          <p>Frontend development of VidyaSarthi, an AI-powered student monitoring application with a team of 4 members. Features role-based dashboards, AI chatbot, attendance tracking, and real-time parent notifications.</p>
+          <div class="project-tags">
+            <span>Flutter</span><span>Dart</span><span>Supabase</span><span>AI</span>
+          </div>
+        </div>
+
+        <!-- AgroHub -->
+        <div class="project-card glass">
+          <div class="project-badge" style="background: linear-gradient(135deg, #22c55e, #16a34a);">🌱 Team Project</div>
+          <div class="project-header">
+            <div class="project-icon">🌾</div>
+            <div class="project-links">
+              <a href="https://github.com/Harsh8-beep" class="proj-link" title="GitHub" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+              <a href="https://agrohub-lxa8.onrender.com" class="proj-link" title="Live Demo" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3>AgroHub – Farmer-to-Consumer Marketplace</h3>
+          <p>Member of a team of 5 in developing AgroHub, a direct farmer-to-consumer marketplace platform. Developed frontend modules to facilitate direct agricultural commerce. (Vibe Coded)</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flask</span><span>Render</span>
+          </div>
+        </div>
+
+        <!-- Portfolio -->
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon">🌐</div>
+            <div class="project-links">
+              <a href="https://github.com/Harsh8-beep" class="proj-link" title="GitHub" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3>Personal Portfolio Website</h3>
+          <p>This very portfolio — a modern, animated website built with pure HTML, CSS & JavaScript. Features particle animations, glassmorphism, smooth scrolling, and a fully responsive design.</p>
+          <div class="project-tags">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Animations</span>
+          </div>
+        </div>
+
+        <!-- Minor Projects -->
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon">💻</div>
+            <div class="project-links">
+              <a href="https://github.com/Harsh8-beep" class="proj-link" title="GitHub" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3>Laptop Recommendation System</h3>
+          <p>An intelligent recommendation engine that suggests laptops based on user preferences, budget, and requirements using data-driven analysis.</p>
+          <div class="project-tags">
+            <span>Python</span><span>ML</span><span>Data Science</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon">📚</div>
+            <div class="project-links">
+              <a href="https://github.com/Harsh8-beep" class="proj-link" title="GitHub" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3>English Learning Platform</h3>
+          <p>An interactive web-based platform designed to help users learn and improve their English language skills through structured lessons and exercises.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-header">
+            <div class="project-icon">📊</div>
+            <div class="project-links">
+              <a href="https://github.com/Harsh8-beep" class="proj-link" title="GitHub" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 013-.4c1.02.005 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3>Data Preprocessing for ML Models</h3>
+          <p>A comprehensive data preprocessing pipeline for machine learning models — covering cleaning, transformation, feature engineering, and handling missing data for production-ready datasets.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Pandas</span><span>NumPy</span><span>Sklearn</span><span>ML</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications & Achievements Section -->
+  <section id="certifications" class="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Recognition</span>
+        <h2 class="section-title">Certifications & <span class="gradient-text">Achievements</span></h2>
+      </div>
+
+      <!-- Certifications Grid -->
+      <h3 class="subsection-title">📜 Certifications & Badges</h3>
+      <div class="cert-grid">
+        <div class="cert-card glass">
+          <div class="cert-icon">🐍</div>
+          <h4>Python Essentials 1</h4>
+          <p>Cisco Networking Academy</p>
+        </div>
+        <div class="cert-card glass">
+          <div class="cert-icon">🐍</div>
+          <h4>Python Essentials 2</h4>
+          <p>Cisco Networking Academy</p>
+        </div>
+        <div class="cert-card glass">
+          <div class="cert-icon">🤖</div>
+          <h4>Apply AI: Analyze Customer Reviews</h4>
+          <p>Cisco Networking Academy</p>
+        </div>
+        <div class="cert-card glass">
+          <div class="cert-icon">🌐</div>
+          <h4>App Development using Flask</h4>
+          <p>Saksham</p>
+        </div>
+        <div class="cert-card glass">
+          <div class="cert-icon">📞</div>
+          <h4>Customer Care Executive Training (600 Hrs)</h4>
+          <p>NCEVT</p>
+        </div>
+      </div>
+
+      <!-- Achievements Grid -->
+      <h3 class="subsection-title" style="margin-top: 60px;">🏆 Achievements & Events</h3>
+      <div class="achievement-grid">
+        <div class="achievement-card glass">
+          <div class="achievement-icon">🏭</div>
+          <h4>TCS Indore – Industrial Visit</h4>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon">🧠</div>
+          <h4>Google AI Day 2.0 – ML Bhopal</h4>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon">🏅</div>
+          <h4>Participant – Smart India Hackathon (SIH)</h4>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon">💡</div>
+          <h4>Participant – Oriental TechHack 2.0</h4>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon">🚀</div>
+          <h4>Participant – BGI Hackathon</h4>
+        </div>
+        <div class="achievement-card glass">
+          <div class="achievement-icon">💭</div>
+          <h4>Participant – Prestige Ideathon</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Passions Section -->
+  <section id="passions" class="passions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Beyond Code</span>
+        <h2 class="section-title">My <span class="gradient-text">Passions</span></h2>
+      </div>
+      <div class="passions-grid">
+        <div class="passion-card glass">
+          <div class="passion-icon">✏️</div>
+          <h4>Sketching</h4>
+        </div>
+        <div class="passion-card glass">
+          <div class="passion-icon">🎬</div>
+          <h4>Video Editing</h4>
+        </div>
+        <div class="passion-card glass">
+          <div class="passion-icon">📰</div>
+          <h4>Reading Daily Blogs</h4>
+        </div>
+        <div class="passion-card glass">
+          <div class="passion-icon">🗺️</div>
+          <h4>Visiting Tourist Places</h4>
+        </div>
+        <div class="passion-card glass">
+          <div class="passion-icon">🔬</div>
+          <h4>Researching New Things</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-desc">Have a project in mind or an opportunity? Let's build something amazing together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card glass">
+            <span class="contact-icon">📧</span>
+            <div>
+              <h4>Professional Email</h4>
+              <a href="mailto:harsh8012004@gmail.com">harsh8012004@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <h4>Personal Email</h4>
+              <a href="mailto:hp8012004@gmail.com">hp8012004@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <span class="contact-icon">📱</span>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+917804844565">+91 78048 44565</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <span class="contact-icon">🐙</span>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/Harsh8-beep" target="_blank">github.com/Harsh8-beep</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <span class="contact-icon">📸</span>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://www.instagram.com/_.sanatani__harsh._?exln=bTM2dmJxZWdxZW1y" target="_blank">@_.sanatani__harsh._</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <span class="contact-icon">📍</span>
+            <div>
+              <h4>Address</h4>
+              <span style="font-size: 0.85rem; color: var(--text-muted);">206, 207 Patel Nagar Colony, Vidisha Road, Bhanpur, Bhopal, MP – 462037</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Your Email" required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn-primary" id="submitBtn">
+            <span>Send Message 🚀</span>
+          </button>
+          <p class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Designed & Built with ❤️ by <span class="gradient-text">Harsh Patel</span></p>
+      <p class="footer-sub">© 2026 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
