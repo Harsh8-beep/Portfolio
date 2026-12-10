@@ -1,10 +1,64 @@
 // ============================================
+// PORTFOLIO STYLE SELECTOR
+// ============================================
+const styleSelector = document.getElementById('styleSelector');
+const accentColorPicker = document.getElementById('accentColor');
+let hasCustomAccent = false;
+let particleAccentColor = accentColorPicker.value;
+const defaultAccents = {
+  skeuo: '#8e482b', neumorphism: '#7651b5', glass: '#b9a4ff', 'liquid-glass': '#8be9df',
+  clay: '#8a50c7', aurora: '#5eead4', iridescent: '#8fffea', metallic: '#b8d1e6',
+  squircle: '#5c5fd6', 'bento-glass': '#93d7ff', 'aurora-glass': '#5eead4',
+  material: '#5c5fd6', 'material-you': '#7b65c5', fluent: '#3976bb',
+  'bento-grid': '#416b9e', 'card-based': '#426bba',
+  flat: '#145fc2', minimal: '#a14d35', swiss: '#a14d35', editorial: '#a14d35',
+  dashboard: '#145fc2', corporate: '#225b91', accessible: '#145fc2', brutal: '#ef3e8d', 'anti-design': '#ff3d00',
+  neo: '#c7ff38', dark: '#9caeff', mono: '#222222', gradient: '#ef94d4', neon: '#38e7f2',
+  retro: '#e64c9b', y2k: '#76e8e3', memphis: '#e64c9b', pixel: '#78efbe',
+  cyberpunk: '#ff58d2', synthwave: '#ff59c7', terminal: '#75f59a', organic: '#467c55',
+  spatial: '#83c5ff', isometric: '#ffb44a', playful: '#d44f9e', cartoon: '#ff6b35',
+  anime: '#df70c8', illustrative: '#437e6b', luxury: '#d3b778'
+};
+
+function applyPortfolioStyle() {
+  const selectedStyle = styleSelector.options[styleSelector.selectedIndex];
+  document.body.dataset.style = selectedStyle.textContent.trim();
+  document.body.dataset.styleFamily = selectedStyle.value;
+  if (!hasCustomAccent) accentColorPicker.value = defaultAccents[selectedStyle.value] || '#a14d35';
+  applyAccentColor();
+  syncThemeParticles();
+}
+
+styleSelector.addEventListener('change', applyPortfolioStyle);
+
+function applyAccentColor() {
+  const hex = accentColorPicker.value;
+  particleAccentColor = hex;
+  const channels = hex.match(/[0-9a-f]{2}/gi).map(channel => parseInt(channel, 16) / 255);
+  const luminance = channels.map(value => value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4);
+  const brightness = 0.2126 * luminance[0] + 0.7152 * luminance[1] + 0.0722 * luminance[2];
+  document.body.style.setProperty('--user-accent', hex);
+  document.body.style.setProperty('--user-accent-contrast', brightness > 0.42 ? '#171717' : '#ffffff');
+}
+
+accentColorPicker.addEventListener('input', () => {
+  hasCustomAccent = true;
+  applyAccentColor();
+  syncThemeParticles();
+});
+applyAccentColor();
+
+// ============================================
 // PARTICLE CANVAS
 // ============================================
 const canvas = document.getElementById('particleCanvas');
 const ctx = canvas.getContext('2d');
 let particles = [];
 let animFrame;
+
+function syncThemeParticles() {
+  particles.forEach(particle => { particle.color = particleAccentColor; });
+}
 
 function resizeCanvas() {
   canvas.width = window.innerWidth;
@@ -20,7 +74,7 @@ class Particle {
     this.speedX = (Math.random() - 0.5) * 0.4;
     this.speedY = (Math.random() - 0.5) * 0.4;
     this.opacity = Math.random() * 0.5 + 0.1;
-    this.color = Math.random() > 0.5 ? '#a855f7' : '#3b82f6';
+    this.color = particleAccentColor;
   }
   update() {
     this.x += this.speedX;
@@ -53,7 +107,7 @@ function drawConnections() {
       if (dist < 100) {
         ctx.save();
         ctx.globalAlpha = (1 - dist / 100) * 0.15;
-        ctx.strokeStyle = '#a855f7';
+        ctx.strokeStyle = particleAccentColor;
         ctx.lineWidth = 0.5;
         ctx.beginPath();
         ctx.moveTo(particles[i].x, particles[i].y);
@@ -220,7 +274,7 @@ const cursorGlow = document.createElement('div');
 cursorGlow.style.cssText = `
   position: fixed; width: 300px; height: 300px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(168,85,247,0.08) 0%, transparent 70%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--user-accent) 10%, transparent) 0%, transparent 70%);
   pointer-events: none; z-index: 9998;
   transform: translate(-50%, -50%);
   transition: opacity 0.3s ease;

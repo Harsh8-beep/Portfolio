@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 
-<body>
+<body data-style="Editorial Minimalism" data-style-family="editorial">
 
   <!-- Animated Background -->
   <div class="bg-canvas">
@@ -40,6 +40,68 @@
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+      <select id="styleSelector" class="style-selector" aria-label="Choose portfolio style">
+        <optgroup label="Morphism">
+          <option value="skeuo">Skeuomorphism</option>
+          <option value="neumorphism">Neumorphism / Soft UI</option>
+          <option value="glass">Glassmorphism</option>
+          <option value="liquid-glass">Liquid Glass</option>
+          <option value="clay">Claymorphism</option>
+          <option value="aurora">Aurora / Mesh Gradient UI</option>
+          <option value="iridescent">Holographic / Iridescent UI</option>
+          <option value="metallic">Metallic / Liquid Metal UI</option>
+          <option value="squircle">Squircle UI</option>
+          <option value="bento-glass">Bento Glass</option>
+          <option value="aurora-glass">Glass + Aurora</option>
+        </optgroup>
+        <optgroup label="Classic and Product UI">
+          <option value="flat">Flat Design</option>
+          <option value="material">Material Design</option>
+          <option value="material-you">Material You</option>
+          <option value="fluent">Fluent Design</option>
+          <option value="minimal">Minimalism</option>
+          <option value="swiss">Swiss / International Style</option>
+          <option value="editorial" selected>Editorial Minimalism</option>
+          <option value="bento-grid">Bento Grid</option>
+          <option value="card-based">Card-based UI</option>
+          <option value="dashboard">Dashboard UI</option>
+          <option value="corporate">Corporate UI</option>
+          <option value="accessible">Accessibility-first UI</option>
+        </optgroup>
+        <optgroup label="Bold and Experimental">
+          <option value="brutal">Brutalism</option>
+          <option value="neo">Neo-brutalism</option>
+          <option value="anti-design">Anti-design</option>
+        </optgroup>
+        <optgroup label="Color and Light">
+          <option value="dark">Dark Mode</option>
+          <option value="mono">Monochrome</option>
+          <option value="gradient">Gradient UI</option>
+          <option value="neon">Glow / Neon UI</option>
+        </optgroup>
+        <optgroup label="Retro and Digital">
+          <option value="retro">Retro / Vintage</option>
+          <option value="y2k">Y2K / Chrome</option>
+          <option value="memphis">Memphis Design</option>
+          <option value="pixel">Pixel Art UI</option>
+          <option value="cyberpunk">Cyberpunk</option>
+          <option value="synthwave">Synthwave</option>
+          <option value="terminal">Terminal / Hacker UI</option>
+        </optgroup>
+        <optgroup label="Creative and Immersive">
+          <option value="organic">Organic / Biomorphic</option>
+          <option value="isometric">3D / Isometric</option>
+          <option value="spatial">Spatial UI</option>
+          <option value="cartoon">Cartoon UI</option>
+          <option value="anime">Anime UI</option>
+          <option value="illustrative">Illustrative UI</option>
+          <option value="luxury">Luxury UI</option>
+        </optgroup>
+      </select>
+      <label class="accent-control" for="accentColor" title="Change the accent color">
+        <span>Color</span>
+        <input id="accentColor" type="color" value="#a14d35" aria-label="Choose accent color" />
+      </label>
       <a href="#contact" class="btn-hire">Hire Me</a>
       <button class="hamburger" id="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
@@ -375,7 +437,7 @@
 
         <!-- AgroHub -->
         <div class="project-card glass">
-          <div class="project-badge" style="background: linear-gradient(135deg, #22c55e, #16a34a);">🌱 Team Project</div>
+          <div class="project-badge">🌱 Team Project</div>
           <div class="project-header">
             <div class="project-icon">🌾</div>
             <div class="project-links">
